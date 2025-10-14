@@ -1,0 +1,48 @@
+# import time
+# from selenium import webdriver
+# from selenium.webdriver.common.action_chains
+import ActionChains
+from selenium.webdriver.common.keys import keys
+#
+# opts = webdriver.ChromeOptions()
+# opts.add_experimental_option("detach", True)
+#
+# driver = webdriver.Chrome(opts)
+#
+# ac_obj = ActionChains(driver)
+#
+# driver.get('https://www.facebook.com/r.php?entry_point=login')
+# time.sleep(2)
+#
+# fname = driver.find_element('xpath','//input[@name="firstname"]')
+# lname = driver.find_element('xpath','//input[@name="lastname"]')
+#
+# fname.send_keys('Harry')
+# time.sleep(2)
+#
+# fname.send_keys(Keys.CONTROL + 'a')
+# fname.send_keys(Keys.CONTROL +'c')
+
+# #########################
+#############
+import time
+from selenium import webdriver
+from selenium.webdriver.common.action_chains import 
+import ActionChains
+from selenium.webdriver.common.keys import Keys
+opts = webdriver.ChromeOptions()
+opts.add_experimental_option("detach", True)
+
+driver = webdriver.Chrome(opts)
+
+ac_obj = ActionChains(driver)
+
+
+driver.get('https://testautomationpractice.blogspot.com/')
+time.sleep(2)
+driver.find_element('xpath','//input[@id="name"]').send_keys('Harry')
+time.sleep(2)
+ac_obj.key_down(keys.CONTROL).send_keys(keys.BACKSPACE).keys_up(keys.CONTROL).perform()
+
+
+

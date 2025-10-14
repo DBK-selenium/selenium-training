@@ -1,0 +1,15 @@
+from selenium import webdriver
+
+opts=webdriver.Firefox()
+
+driver.get('https://testautomationpractice.blogspot.com/')
+time.sleep(2)
+
+driver.find_element('class name','form-control').send_keys('Barath')
+time.sleep(1)
+driver.find_element('class name','form-control').send_keys('kumar@gmail.com')
+
+
+
+
+

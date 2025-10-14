@@ -1,5 +1,5 @@
-num =int(input(" enter the number: ")
-if num%2==0:
-    print("even")
-else:
-    print("odd")
+for num in range(1,10):
+    if num%2==0:
+        print("even")
+    else:
+        print("odd")
